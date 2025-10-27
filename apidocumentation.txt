@@ -1,0 +1,91 @@
+/admin/authorsuser
+﻿
+
+POST
+register
+http://localhost:8080/users/register
+﻿
+
+Request Headers
+Content-Type
+application/json
+Body
+raw (json)
+json
+{
+  "first_name": "Halim",
+  "last_name": "Iskandar",
+  "address": "Jakarta",
+  "email": "halim2@example.com",
+  "password": "secret12",
+  "date_of_birth": "1990-01-10"
+}
+POST
+login
+http://localhost:8080/users/login
+﻿
+
+Request Headers
+Content-Type
+application/json
+Body
+raw (json)
+json
+{
+  "email": "halim1@example.com",
+  "password": "secret12"
+}
+GET
+me
+http://localhost:8080/users/me
+﻿
+
+Request Headers
+Authorization
+Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImhhbGltMUBleGFtcGxlLmNvbSIsImV4cCI6MTc2MTQ3ODkxOSwic3ViIjoxfQ.bgV_PJbJCfQB95FL4s_MN-KbyM58-RGOTuPWbILd6n4
+Accept
+application/json
+GET
+books
+http://localhost:8080/books
+﻿
+
+Request Headers
+Authorization
+Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImhhbGltMUBleGFtcGxlLmNvbSIsImV4cCI6MTc2MTQ5Mjc4OSwic3ViIjoxfQ.4iNIeSIfrSrqdwXFRGjduBM5V9n6v0IFlHd1frYdqLA
+GET
+books?genre=id
+http://localhost:8080/books?genre=10
+﻿
+
+Request Headers
+Authorization
+Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImhhbGltMUBleGFtcGxlLmNvbSIsImV4cCI6MTc2MTQ5Mjc4OSwic3ViIjoxfQ.4iNIeSIfrSrqdwXFRGjduBM5V9n6v0IFlHd1frYdqLA
+Query Params
+genre
+10
+POST
+loans
+http://localhost:8080/loans
+﻿
+
+Request Headers
+Content-Type
+application/json
+Authorization
+Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImhhbGltMUBleGFtcGxlLmNvbSIsImV4cCI6MTc2MTQ5Mjc4OSwic3ViIjoxfQ.4iNIeSIfrSrqdwXFRGjduBM5V9n6v0IFlHd1frYdqLA
+Body
+raw (json)
+json
+{
+  "book_id": 4,
+  "duration": 7
+}
+GET
+admin/authors
+http://localhost:8080/admin/authors
+﻿
+
+Request Headers
+Authorization
+Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImhhbGltMUBleGFtcGxlLmNvbSIsImV4cCI6MTc2MTQ5Mjc4OSwic3ViIjoxfQ.4iNIeSIfrSrqdwXFRGjduBM5V9n6v0IFlHd1frYdqLA
